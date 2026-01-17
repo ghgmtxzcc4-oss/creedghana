@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CREED Ghana | Visioneering National Renewal</title>
+    <meta name="description" content="CREED Ghana - Civic Renewal, Education, Engagement, and Development. A framework for transforming Ghana's civic education.">
+    <meta name="keywords" content="civic education, Ghana, national anthem, citizenship, NCCE, democracy">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #1B4F72 0%, #154360 100%);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+            min-height: 60vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        
+        .hero h1 {
+            font-size: 3.5rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+            letter-spacing: 2px;
+        }
+        
+        .hero h2 {
+            font-size: 1.5rem;
+            font-weight: 400;
+            margin-bottom: 30px;
+            opacity: 0.95;
+        }
+        
+        .hero .motto {
+            font-style: italic;
+            color: #D4AC0D;
+            font-size: 1.2rem;
+            margin-top: 20px;
+        }
+        
+        .emblem {
+            margin-bottom: 25px;
+        }
+        
+        .emblem svg {
+            filter: drop-shadow(0 4px 8px rgba(0,0,0,0.3));
+        }
+        
+        /* Sections */
+        section {
+            padding: 60px 20px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        section h2 {
+            color: #1B4F72;
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #D4AC0D;
+        }
+        
+        section p {
+            margin-bottom: 15px;
+            font-size: 1.05rem;
+        }
+        
+        /* Framework Section */
+        .framework {
+            background: #f8f9fa;
+        }
+        
+        .framework-list {
+            list-style: none;
+            margin-top: 20px;
+        }
+        
+        .framework-list li {
+            padding: 15px 20px;
+            margin-bottom: 15px;
+            background: white;
+            border-left: 4px solid #D4AC0D;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+        
+        .framework-list li strong {
+            color: #1B4F72;
+            display: block;
+            font-size: 1.1rem;
+            margin-bottom: 5px;
+        }
+
+        /* Emblem Philosophy Section */
+        .emblem-philosophy {
+            background: white;
+        }
+
+        .emblem-philosophy h3 {
+            color: #1B4F72;
+            font-size: 1.3rem;
+            margin-top: 30px;
+            margin-bottom: 15px;
+        }
+
+        .emblem-elements p {
+            margin-bottom: 12px;
+            padding-left: 15px;
+            border-left: 3px solid #D4AC0D;
+        }
+
+        .creed-meaning {
+            list-style: none;
+            margin-top: 15px;
+        }
+
+        .creed-meaning li {
+            padding: 8px 0;
+            padding-left: 10px;
+        }
+
+        .creed-meaning li strong {
+            color: #C0392B;
+            font-size: 1.1rem;
+        }
+
+        .emblem-conclusion {
+            text-align: center;
+            font-size: 1.2rem;
+            color: #1B4F72;
+            margin-top: 25px;
+            padding-top: 20px;
+            border-top: 2px solid #D4AC0D;
+        }
+        
+        /* Download Button */
+        .download-section {
+            text-align: center;
+            padding: 50px 20px;
+            background: #1B4F72;
+        }
+        
+        .download-btn {
+            display: inline-block;
+            background: #D4AC0D;
+            color: #1B4F72;
+            padding: 18px 40px;
+            font-size: 1.2rem;
+            font-weight: 600;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        
+        .download-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+        }
+        
+        .download-section p {
+            color: white;
+            margin-top: 15px;
+            opacity: 0.9;
+        }
+        
+        /* Partners Section */
+        .partners ul {
+            list-style: none;
+            margin-top: 15px;
+        }
+        
+        .partners li {
+            padding: 8px 0;
+            padding-left: 25px;
+            position: relative;
+        }
+        
+        .partners li::before {
+            content: "•";
+            color: #D4AC0D;
+            font-size: 1.5rem;
+            position: absolute;
+            left: 0;
+            top: 5px;
+        }
+        
+        /* About Section */
+        .about {
+            background: #f8f9fa;
+        }
+        
+        /* Contact Section */
+        .contact {
+            text-align: center;
+            padding: 50px 20px;
+        }
+        
+        .contact-btn {
+            display: inline-block;
+            background: #1B4F72;
+            color: white;
+            padding: 15px 35px;
+            font-size: 1.1rem;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background 0.2s;
+        }
+        
+        .contact-btn:hover {
+            background: #154360;
+        }
+        
+        /* Footer */
+        footer {
+            background: #1B4F72;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+        
+        footer .quote {
+            font-style: italic;
+            opacity: 0.9;
+            margin-bottom: 10px;
+            font-size: 1rem;
+        }
+        
+        footer .attribution {
+            color: #D4AC0D;
+            margin-bottom: 20px;
+        }
+        
+        footer .copyright {
+            font-size: 0.9rem;
+            opacity: 0.7;
+        }
+        
+        /* Mobile Responsive */
+        @media (max-width: 600px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .hero h2 {
+                font-size: 1.2rem;
+            }
+            
+            section {
+                padding: 40px 15px;
+            }
+            
+            section h2 {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <!-- CREED Emblem -->
+        <div class="emblem">
+            <img src="creed_emblem.png" alt="CREED Ghana Emblem" width="280">
+        </div>
+        <h1>CREED GHANA</h1>
+        <h2>Visioneering National Renewal</h2>
+    </header>
+
+    <!-- Introduction -->
+    <section class="intro">
+        <h2>About CREED</h2>
+        <p>CREED Ghana is a civic education initiative that takes Ghana's founding texts seriously.</p>
+        <p>We believe the National Anthem's call for "true humility" and "fearless honesty," and the Pledge's commitment to "uphold and defend the good name of Ghana," contain the moral foundations for national renewal.</p>
+        <p>We are developing curricula, training programs, and assessment tools that help Ghanaians—especially young people—move from reciting these texts to embodying their values.</p>
+    </section>
+
+    <!-- Framework -->
+    <section class="framework">
+        <h2>Five Pillars for National Renewal</h2>
+        <ul class="framework-list">
+            <li>
+                <strong>1. Civic Literacy & Values Education</strong>
+                Teaching Ghana's moral texts as living documents
+            </li>
+            <li>
+                <strong>2. Ethical Leadership & Accountability</strong>
+                The Leadership Lens: Vision, Virtue, Voice, Vigilance
+            </li>
+            <li>
+                <strong>3. Participatory Citizenship & Community Action</strong>
+                Youth-led projects that translate values into change
+            </li>
+            <li>
+                <strong>4. Civic Technology & Innovation</strong>
+                Digital tools for democratic participation
+            </li>
+            <li>
+                <strong>5. Monitoring, Evaluation & Sustainability</strong>
+                The Renewal Index for measuring progress
+            </li>
+        </ul>
+    </section>
+
+    <!-- Emblem Philosophy -->
+    <section class="emblem-philosophy">
+        <h2>The CREED Emblem</h2>
+        <p>The emblem of the CREED Institute and Foundation represents a union of knowledge, conscience, and national service. Each element expresses a principle central to Ghanaian renewal.</p>
+        
+        <div class="emblem-elements">
+            <p><strong>The Circular Red Ring</strong> — Unity, continuity, and shared purpose. Its deep red echoes sacrifice and commitment to the nation.</p>
+            
+            <p><strong>The Rising Black Star</strong> — Guidance, vision, and conscience. The moral light that directs the nation's destiny, recalling Ghana's pioneering spirit.</p>
+            
+            <p><strong>The Open Golden Book</strong> — Wisdom and the pursuit of truth. Education and truth must form the foundation of every act of service.</p>
+            
+            <p><strong>The Five Green Lines</strong> — Each represents one of the five pillars: <em>Civic Literacy & Values Education, Ethical Leadership & Accountability, Participatory Citizenship & Community Action, Civic Technology & Innovation, and Monitoring, Evaluation & Sustainability</em>. Their forest green signifies growth and renewal.</p>
+        </div>
+
+        <h3>The Meaning of CREED</h3>
+        <ul class="creed-meaning">
+            <li><strong>C</strong>ivic <strong>R</strong>enewal</li>
+            <li><strong>E</strong>ducation</li>
+            <li><strong>E</strong>ngagement</li>
+            <li><strong>D</strong>evelopment</li>
+        </ul>
+
+        <p class="emblem-conclusion"><em>"To Know, To Serve, To Renew."</em></p>
+    </section>
+
+    <!-- Download -->
+    <section class="download-section">
+        <a href="CREED_Executive_Brief.pdf" class="download-btn">Download the Executive Brief (PDF)</a>
+        <p>8-page overview of the CREED vision and framework</p>
+    </section>
+
+    <!-- Partners -->
+    <section class="partners">
+        <h2>Seeking Partners</h2>
+        <p>CREED Ghana is seeking partners to move from vision to implementation. We welcome conversations with:</p>
+        <ul>
+            <li>Educators and schools interested in pilot programs</li>
+            <li>Researchers interested in civic education evaluation</li>
+            <li>Government agencies (NCCE, GES, Ministry of Education)</li>
+            <li>Civil society organizations with aligned missions</li>
+            <li>Foundations and development partners</li>
+        </ul>
+        <p style="margin-top: 20px;">We offer free curricula, training materials, and assessment tools to institutional partners.</p>
+    </section>
+
+    <!-- About -->
+    <section class="about">
+        <h2>About the Founder</h2>
+        <p><strong>Ben Adarkwa Dwamena, MD</strong> is a nuclear medicine physician and an associate professor emeritus of radiology at the University of Michigan, Ann Arbor.</p>
+        <p>Born in Ghana, he developed CREED from a conviction that national renewal begins with individual character formation—and that Ghana's own moral traditions provide sufficient foundation for civic transformation.</p>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact">
+        <h2>Contact</h2>
+        <p style="margin-bottom: 20px;">Interested in learning more or exploring partnership?</p>
+        <a href="mailto:info@creedghana.org" class="contact-btn">Get in Touch</a>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p class="quote">"Fill our hearts with true humility, make us cherish fearless honesty"</p>
+        <p class="attribution">— Ghana National Anthem</p>
+        <p class="copyright">© 2026 CREED Institute and Foundation</p>
+    </footer>
+
+</body>
+</html>
